@@ -28,7 +28,7 @@ Welcome to the GMContainers wiki!
 ## [Algorithms](Algorithms)
 ### Check
 
-### Check
+### Iterate
 
 ### Weak Sort
 
