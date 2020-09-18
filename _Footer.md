@@ -1,0 +1,1 @@
+_STL for GameMaker Studio 2 [Wiki](Home)_
