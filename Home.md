@@ -1,4 +1,3 @@
-Welcome to the GMContainers wiki!
 ## [Home](Home)
 - [Overview](Overview)
 - [Introduction](Introduction)
