@@ -1,1 +1,1 @@
-_STL for GameMaker Studio 2 [Wiki](Home)_
+_GMSTL [Wiki](Home)_
