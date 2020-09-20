@@ -1,7 +1,6 @@
 ## [Home](Home)
 - [Overview](Overview)
 - [Introduction](Introduction)
-- [Copyright](Copyright)
 
 ## [Containers](Containers)
 - [Array](Array)
