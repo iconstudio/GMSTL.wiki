@@ -1,6 +1,38 @@
- GMSTL is an implement of STL of C++ to GameMaker Studio 2. This library includes algorithms, data containers, container iterators, and some utilities. I prefered to use builtin features, so not everything is same as the STL. However also I was likely to find the most proper way for both.
+ GMSTL is an implement of STL of C++ to GameMaker Studio 2.
 
- GMSTL's APIs are 
+## Contents
+###  Algorithms
+  * [x] Check: All, Any and None
+  * [x] Iterate: Foreach
+  * [x] Search: Find, Count, Binary Search
+  * [x] Simple Modify: Erase, Insert and Assign (Only for sequential containers)
+  * [x] Swap
+  * [x] Overwrite: Move, Fill, Copy and Replace
+  * [x] Modify: Transform, Rotate, Reverse
+  * [x] Pole: Min/Max Elements, Low/Upper Bounds
+  * [x] Sort: Quick Sort, Selection Sort, Insertion Sort, Merge Sort
+  * [x] Weak Sort: Merge, Inner Merge, Nth Element, Partition, Partition by a Pivot
+  * [x] Random: Shuffle by Engine and Generator
 
- I personally put my heavy efforts for it, and I am glad you to use my library!
- All trademarks are not owned by me. "GameMaker", "GameMaker Studio 2" are trademark of YoYo Game Ltd.
+###  Sequential Containers
+  * [x] List
+  * [x] Array
+
+###  Container Adapters
+  * [x] Stack
+  * [x] Queue
+  * [x] Priority Dequeue
+  * [x] Priority Queue
+  * [x] Builtin Priority Queue
+
+###  Associative Containers
+  * [x] Ordered Map
+  * [x] Ordered Multiple Map
+  * [x] Unordered Map
+
+###  Graph Containers:
+  * [ ] Grid
+  * [x] Heap Tree
+  * [x] Binary Tree
+  * [x] Binary Search Tree
+  * [ ] Red-Black Tree
