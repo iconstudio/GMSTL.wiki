@@ -3,28 +3,28 @@
 - [Introduction](Introduction)
 
 ## [Containers](Containers)
-### Sequencial Containers
-- [Array](Array)
-- [List](List)
+### [Sequencial Containers](Containers-Sequencial)
+- [Array](Containers-Sequencial-Array)
+- [List](Containers-Sequencial-List)
 
-### Graph Containers
-- [Grid](Grid)
-- [Heap Tree](Heap-Tree)
-- [Binary Tree](Binary-Tree)
-- [Binary Search Tree](Binary-Search-Tree)
-- [Red Black Tree](Red-Black-Tree)
+### [Graph Containers](Containers-Graph)
+- [Grid](Containers-Graph-Grid)
+- [Heap Tree](Containers-Graph-HeapTree)
+- [Binary Tree](Containers-Graph-BinaryTree)
+- [Binary Search Tree](Containers-Graph-BinarySearchTree)
+- [Red Black Tree](Containers-Graph-RedBlackTree)
 
-### Assosiative Containers
-- [Map](Map)
-- [Multimap](Multimap)
-- [Unordered Map](Unordered-Map)
+### (Assosiative Containers)[Containers-Assosiative]
+- [Map](Containers-Assosiative-Map)
+- [Multimap](Containers-Assosiative-Multimap)
+- [Unordered Map](Containers-Assosiative-UnorderedMap)
 
-### Adapter Containers
-- [Stack](Stack)
-- [Queue](Queue)
-- [Priority Deque](Priority-Deque)
-- [Priority Queue](Priority-Queue)
-- [Builtin Priority Queue](Builtin-Priority-Queue)
+### [Adapter Containers](Containers-Adapter)
+- [Stack](Containers-Adapter-Stack)
+- [Queue](Containers-Adapter-Queue)
+- [Priority Deque](Containers-Adapter-PriorityDeque)
+- [Priority Queue](Containers-Adapter-PriorityQueue)
+- [Builtin Priority Queue](Containers-Adapter-BuiltinPriorityQueue)
 
 ## [Iterators](Iterators)
 ### Iterator Tags
