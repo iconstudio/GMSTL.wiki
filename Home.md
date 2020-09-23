@@ -29,7 +29,7 @@
 - [Stack](Stack)
 - [Queue](Queue)
 - [Priority Queue](Priority-Queue)
-- [Priority Deque](Priorit-yDeque)
+- [Priority Deque](Priorit-Deque)
 - [Builtin Priority Queue](Builtin-Priority-Queue)
 
 ## [Iterators](Iterators)
