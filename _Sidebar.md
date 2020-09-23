@@ -1,7 +1,6 @@
-# [Home](Home)
+### [Home](Home)
 
-# Contents
---
+### Contents
 - [Containers](Containers)
 - [Iterators](Iterators)
 - [Algorithms](Algorithms)
