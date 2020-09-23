@@ -8,8 +8,6 @@
 
 이렇게 다양한 도구들을 이제 게임메이커에서도 사용하실 수 있습니다! 각 요소에 대한 더 자세한 설명은 항목 페이지를 확인하세요.
 
-- [Introduction](Introduction)
-
 ## [Containers](Containers)
 ### [Sequential Containers](Containers-Sequential)
 - [Array](Containers-Sequential-Array)
