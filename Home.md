@@ -3,7 +3,7 @@
 - [Introduction](Introduction)
 
 ## [Containers](Containers)
-### [Sequencial Containers](Containers-Sequencial)
+### [Sequential Containers](Containers-Sequential)
 - [Array](Containers-Sequencial-Array)
 - [List](Containers-Sequencial-List)
 
