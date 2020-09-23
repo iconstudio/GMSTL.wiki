@@ -4,8 +4,8 @@
 
 ## [Containers](Containers)
 ### [Sequential Containers](Containers-Sequential)
-- [Array](Containers-Sequencial-Array)
-- [List](Containers-Sequencial-List)
+- [Array](Containers-Sequential-Array)
+- [List](Containers-Sequential-List)
 
 ### [Graph Containers](Containers-Graph)
 - [Grid](Containers-Graph-Grid)
