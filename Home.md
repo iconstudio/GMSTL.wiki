@@ -12,9 +12,9 @@
 #### [Sequential Containers](Containers-Sequential)
 - [Array](Array)
 - [List](List)
+- [Grid](Grid)
 
 #### [Graph Containers](Containers-Graph)
-- [Grid](Grid)
 - [Heap Tree](Heap-Tree)
 - [Binary Tree](Binary-Tree)
 - [Binary Search Tree](Binary-Search-Tree)
