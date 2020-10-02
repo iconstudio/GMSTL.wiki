@@ -11,6 +11,7 @@
 - last(): 개구간에서 정의된 마지막 반복자를 반환합니다.
 - set_at(index, value): 위치 index에 원소를 할당합니다. 크기 밖의 원소에 할당하면 예외가 발생합니다.
 - assign(begin, end): 반복자 구간 [begin, end]의 원소들을 삽입합니다.
-- location(value): 저장고 내에서 원소의 위치 반복자를 반환합니다. 
+- location(value): 저장고 내에서 원소의 위치 반복자를 반환합니다.
+- contains(value): 저장고 내에 해당 원소가 존재하는지 여부를 반환합니다.
 - destroy(): 내장 배열을 파괴하고 쓰레기 수집을 실행합니다.
 
