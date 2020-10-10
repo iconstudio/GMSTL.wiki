@@ -8,7 +8,7 @@
  이렇게 다양한 도구들을 이제 게임메이커에서도 사용하실 수 있습니다! 이 라이브러리들은 서로 의존적인 관계를 갖고 있으며 호환성이 매우 좋습니다. 여러분은 이 도구를 사용하여 효율적인 자료 관리를 하실 수 있습니다. 또한 몇몇 논리식을 처리할 때도 큰 도움이 될겁니다. 각 요소에 대한 더 자세한 설명은 항목 페이지를 확인하세요.
 
 ## Contents
-### [Containers](Containers)
+### Containers
 #### [Sequential Containers](Containers-Sequential)
 - [Array](Array)
 - [List](List)
