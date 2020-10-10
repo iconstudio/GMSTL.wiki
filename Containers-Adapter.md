@@ -5,4 +5,4 @@
 - [Stack](Stack)
 - [Queue](Queue)
 - [Priority Queue](Priority-Queue)
-- [Priority Deque]
+- [Priority Deque](Priority-Deque)
