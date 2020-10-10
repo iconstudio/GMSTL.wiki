@@ -11,7 +11,6 @@ Queue가 제공하는 API는 다음과 같습니다:
 - `tail()`: 마지막 원소를 반환합니다.
 - `push(element)`: 저장고 맨 마지막에 원소를 삽입합니다.
 - `push_back(element)`: 저장고 맨 마지막에 원소를 삽입합니다.
-- `assign(begin, end)`: 반복자 구간 [begin, end]의 원소들을 삽입합니다.
 - `pop()`: 첫번째 원소를 삭제합니다.
 - `pop_front()`: 첫번째 원소의 값을 반환하고, 삭제합니다.
 - `read(data_string)`: 문자열에서 저장고를 읽어옵니다.
