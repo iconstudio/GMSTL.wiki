@@ -33,13 +33,6 @@
 - [Builtin Priority Queue](Builtin-Priority-Queue)
 
 ### [Iterators](Iterators)
-#### Iterator Tags
-
-#### Iterator Traits
-
-#### Linear Iterators
-
-#### Map Iterator
 
 ### [Algorithms](Algorithms)
 #### Check
