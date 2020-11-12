@@ -35,15 +35,7 @@
 ### [Iterators](Iterators)
 
 ### [Algorithms](Algorithms)
-#### Check
-
-#### Iterate
-
-#### Weak Sort
-
-#### Sort
 
 ### Idea
-- [How to implement the idea of STL](Idea)
 - [C++ Standard Library References](https://en.cppreference.com/w/)
 - [MSVC STL Repository](https://github.com/microsoft/STL)
